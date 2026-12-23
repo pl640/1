@@ -12,11 +12,11 @@ http://5daf713a.kazaktelekom.com/iptv/ENZCFEEF6RUX5L/9215/index.m3u8
 #EXTINF:-1 ,Беларусь 1
 http://5daf713a.kazaktelekom.com/iptv/ENZCFEEF6RUX5L/2170/index.m3u8
 #EXTINF:-1 ,Беларусь 2
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus2.smil/playlist.m3u8
+https://edge20.dc.beltelecom.by/ngtrk/_definst_/smil:belarus2.smil/chunklist_b1460000_sleng.m3u8
 #EXTINF:-1 ,Беларусь 3
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus3.smil/playlist.m3u8
+https://edge20.dc.beltelecom.by/ngtrk/_definst_/smil:belarus3.smil/chunklist_b1460000_sleng.m3u8
 #EXTINF:-1 ,Беларусь 5
-https://edge53.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5.smil/chunklist_w857073428_b1460000_sleng.m3u8
+https://edge20.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5.smil/chunklist_b1460000_sleng.m3u8
 #EXTINF:-1 ,НТВ
 http://5daf713a.kazaktelekom.com/iptv/ENZCFEEF6RUX5L/501/index.m3u8
 #EXTINF:-1 ,СТВ
